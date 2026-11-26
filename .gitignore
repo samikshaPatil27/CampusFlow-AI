@@ -16,5 +16,8 @@ Thumbs.db
 
 uploads/
 
+docs/
+postman/
+
 /docs/evaluation-dataset.json
 /docs/evaluation-results.json
